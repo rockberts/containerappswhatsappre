@@ -1,0 +1,14 @@
+{
+    "containerApps.deploymentConfigurations": [
+        {
+            "label": "orquestador",
+            "type": "AcrDockerBuildRequest",
+            "dockerfilePath": "src\\Dockerfile",
+            "srcPath": "src",
+            "envPath": ".env",
+            "resourceGroup": "rg-cnt-app-agent",
+            "containerApp": "orquestador",
+            "containerRegistry": "rgcntappagentb37ee0"
+        }
+    ]
+}
